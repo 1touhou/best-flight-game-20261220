@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwing Courier — a small flight game</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="720"></canvas>
+  <section id="briefing" aria-label="Mission briefing">
+    <h1>EMBERWING COURIER</h1>
+    <p class="tagline">Thread the beacon rings over Ember Vale, then bring the little mail plane home to the strip before the fuel runs dry.</p>
+    <ul class="keys">
+      <li><b>W / S</b> or <b>↑ / ↓</b> — pitch</li>
+      <li><b>A / D</b> or <b>← / →</b> — bank &amp; turn</li>
+      <li><b>Shift / Ctrl</b> — throttle up / down</li>
+      <li><b>Mouse</b> — gentle steering &nbsp;·&nbsp; <b>C</b> camera &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart &nbsp;·&nbsp; <b>M</b> sound</li>
+    </ul>
+    <p class="start">Press <b>Enter</b> or click to take off</p>
+  </section>
+  <section id="debrief" aria-label="Flight debrief" hidden>
+    <h2 id="debrief-title">Flight complete</h2>
+    <p id="debrief-body"></p>
+    <p class="start">Press <b>R</b> to fly again</p>
+  </section>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
